@@ -1,0 +1,24 @@
+seed: 0
+data:
+  h5: data/fake_radioml.h5
+  out: data/processed
+  per_block: 64
+  unknown: ["GMSK", "AM-SSB-SC", "32APSK", "OOK"]
+train:
+  epochs: 2
+  batch_size: 128
+  lr: 0.002
+  weight_decay: 0.01
+  label_smoothing: 0.05
+  early_stop_patience: 3
+  augment: true
+openmax:
+  tail: 20
+  alpha: 5
+  snr_bins: [[-20, -1], [0, 9], [10, 30]]
+hop:
+  steps: 200
+  batch_size: 64
+threat:
+  steps: 200
+  batch_size: 64

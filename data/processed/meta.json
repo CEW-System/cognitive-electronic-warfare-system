@@ -1,0 +1,34 @@
+{
+  "known": [
+    "32PSK",
+    "16APSK",
+    "32QAM",
+    "FM",
+    "OQPSK",
+    "8ASK",
+    "BPSK",
+    "8PSK",
+    "4ASK",
+    "16PSK",
+    "64APSK",
+    "128QAM",
+    "128APSK",
+    "AM-DSB-SC",
+    "AM-SSB-WC",
+    "64QAM",
+    "QPSK",
+    "256QAM",
+    "AM-DSB-WC",
+    "16QAM"
+  ],
+  "unknown": [
+    "GMSK",
+    "AM-SSB-SC",
+    "32APSK",
+    "OOK"
+  ],
+  "per_block": 64,
+  "seed": 0,
+  "n_known": 5120,
+  "n_unknown": 1024
+}

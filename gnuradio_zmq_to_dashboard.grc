@@ -1,0 +1,12 @@
+# Minimal GNU Radio (GRC) flow idea (receive-only):
+# RTL-SDR Source (or File Source) -> (optional) Low Pass/decimate to training rate
+# -> Stream to Vector (1024) optional -> Vector to Stream -> ZMQ PUB Sink (tcp://127.0.0.1:5555, complex)
+#
+# This repo cannot run GRC headlessly here; build this in GNU Radio Companion:
+# 1. Source: osmocom Source (RTL-SDR) OR File Source (complex64 .cfile)
+# 2. Optional: Rational Resampler / FIR filter to match training sample rate.
+# 3. Sink: ZMQ PUB Sink
+#    - Address: tcp://127.0.0.1:5555
+#    - Socket type: PUB
+#    - Data type: complex
+# 4. Start the flowgraph, then run: streamlit run app.py and select "GNU Radio ZMQ".

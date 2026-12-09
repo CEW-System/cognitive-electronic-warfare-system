@@ -1,0 +1,10 @@
+{
+  "note": "Synthetic/demo datasets only. No real RF capture. No transmit/jamming.",
+  "iq_files": {
+    "benign_iq.npy": "low-power noise + occasional weak tone (demo)",
+    "suspicious_iq.npy": "intermittent moderate bursts (demo)",
+    "threatening_iq.npy": "persistent strong rising hopping-pattern signal (demo)"
+  },
+  "threat_features_dataset.npz": "simulated LSTM feature sequences (X: [N,16,6], y: [N]) labels 0=non-threatening,1=suspicious,2=hostile",
+  "threat_features_dataset.csv": "per-sequence mean features + label (for inspection)"
+}

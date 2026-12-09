@@ -1,0 +1,15 @@
+[theme]
+base = "dark"
+primaryColor = "#00E5FF"
+backgroundColor = "#090A0F"
+secondaryBackgroundColor = "#12151E"
+textColor = "#E8EDF2"
+font = "monospace"
+
+[client]
+# Keep the top-right app toolbar visible: Deploy button + "⋮" menu.
+toolbarMode = "developer"
+showErrorDetails = true
+
+[browser]
+gatherUsageStats = false
